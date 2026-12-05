@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+	--font-sans: 'Poppins', sans-serif;
+	--bahria-navy: #102a43;
+	--bahria-navy-deep: #0b1f33;
+	--bahria-gold: #b88724;
+	--bahria-gold-bright: #e9b949;
+	--bahria-cream: #f7f4ed;
+	--bahria-ink: #243b53;
+}
+
+html,
+body {
+	font-family: 'Poppins', sans-serif !important;
+	background: var(--bahria-cream);
+	color: var(--bahria-ink);
+}
+
+button,
+input,
+select,
+textarea {
+	font-family: 'Poppins', sans-serif;
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Bahria Table Cafeteria Management System",
+  "description": "Premium university cafeteria ordering, kitchen queue, faculty priority, and campus delivery experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
